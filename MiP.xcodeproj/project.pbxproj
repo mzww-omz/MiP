@@ -1,0 +1,45 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 77;
+ objects = {
+ A00000000000000000000001 = {isa = PBXProject; buildConfigurationList = A00000000000000000000005; compatibilityVersion = "Xcode 16.0"; developmentRegion = en; knownRegions = (en, Base); mainGroup = A00000000000000000000002; preferredProjectObjectVersion = 77; productRefGroup = A00000000000000000000003; targets = (A00000000000000000000004, B00000000000000000000001); };
+ A00000000000000000000002 = {isa = PBXGroup; children = (A00000000000000000000006, A00000000000000000000014, B00000000000000000000002, A00000000000000000000003); sourceTree = "<group>"; };
+ A00000000000000000000003 = {isa = PBXGroup; children = (A00000000000000000000007, B00000000000000000000003); name = Products; sourceTree = "<group>"; };
+ A00000000000000000000004 = {isa = PBXNativeTarget; buildConfigurationList = A00000000000000000000008; buildPhases = (A00000000000000000000009, A00000000000000000000016, B00000000000000000000009); buildRules = (); dependencies = (B0000000000000000000000A); fileSystemSynchronizedGroups = (A00000000000000000000006); name = MiP; productName = MiP; productReference = A00000000000000000000007; productType = "com.apple.product-type.application"; };
+ A00000000000000000000005 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000010, A00000000000000000000011); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+ A00000000000000000000006 = {isa = PBXFileSystemSynchronizedRootGroup; path = MiP; sourceTree = "<group>"; };
+ A00000000000000000000007 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = MiP.app; sourceTree = BUILT_PRODUCTS_DIR; };
+ A00000000000000000000008 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000012, A00000000000000000000013); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+ A00000000000000000000009 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+ A00000000000000000000010 = {isa = XCBuildConfiguration; buildSettings = {SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 26.0; SWIFT_VERSION = 6.0; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+ A00000000000000000000011 = {isa = XCBuildConfiguration; buildSettings = {SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 26.0; SWIFT_VERSION = 6.0; SWIFT_COMPILATION_MODE = wholemodule; }; name = Release; };
+ A00000000000000000000012 = {isa = XCBuildConfiguration; baseConfigurationReference = A00000000000000000000014; buildSettings = {}; name = Debug; };
+ A00000000000000000000013 = {isa = XCBuildConfiguration; baseConfigurationReference = A00000000000000000000014; buildSettings = {}; name = Release; };
+ A00000000000000000000014 = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = MiP.xcconfig; sourceTree = SOURCE_ROOT; };
+ A00000000000000000000016 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+ B00000000000000000000001 = {isa = PBXNativeTarget; name = DiscordIPC; productName = DiscordIPC; productReference = B00000000000000000000003; productType = "com.apple.product-type.xpc-service"; buildConfigurationList = B00000000000000000000004; buildPhases = (B00000000000000000000007); buildRules = (); dependencies = (); };
+ B00000000000000000000002 = {isa = PBXGroup; path = DiscordIPC; sourceTree = "<group>"; children = (B0000000000000000000000C, B0000000000000000000000D, B0000000000000000000000E, B00000000000000000000015); };
+ B00000000000000000000003 = {isa = PBXFileReference; explicitFileType = "wrapper.xpc-service"; path = local.mip.player.discord-ipc.xpc; sourceTree = BUILT_PRODUCTS_DIR; };
+ B00000000000000000000004 = {isa = XCConfigurationList; buildConfigurations = (B00000000000000000000005, B00000000000000000000006); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+ B00000000000000000000005 = {isa = XCBuildConfiguration; baseConfigurationReference = B00000000000000000000015; buildSettings = {}; name = Debug; };
+ B00000000000000000000006 = {isa = XCBuildConfiguration; baseConfigurationReference = B00000000000000000000015; buildSettings = {}; name = Release; };
+ B00000000000000000000007 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B00000000000000000000011, B00000000000000000000012, B00000000000000000000013, B00000000000000000000014); runOnlyForDeploymentPostprocessing = 0; };
+ B00000000000000000000008 = {isa = PBXBuildFile; fileRef = B00000000000000000000003; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy); }; };
+ B00000000000000000000009 = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = "$(CONTENTS_FOLDER_PATH)/XPCServices"; dstSubfolderSpec = 16; files = (B00000000000000000000008); name = "Embed XPC Services"; runOnlyForDeploymentPostprocessing = 0; };
+ B0000000000000000000000A = {isa = PBXTargetDependency; target = B00000000000000000000001; targetProxy = B0000000000000000000000B; };
+ B0000000000000000000000B = {isa = PBXContainerItemProxy; containerPortal = A00000000000000000000001; proxyType = 1; remoteGlobalIDString = B00000000000000000000001; remoteInfo = DiscordIPC; };
+ B0000000000000000000000C = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+ B0000000000000000000000D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscordRPC.swift; sourceTree = "<group>"; };
+ B0000000000000000000000E = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+ B0000000000000000000000F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiP/DiscordActivity.swift; sourceTree = SOURCE_ROOT; };
+ B00000000000000000000010 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MiP/DiscordPresenceIPC.swift; sourceTree = SOURCE_ROOT; };
+ B00000000000000000000011 = {isa = PBXBuildFile; fileRef = B0000000000000000000000C; };
+ B00000000000000000000012 = {isa = PBXBuildFile; fileRef = B0000000000000000000000D; };
+ B00000000000000000000013 = {isa = PBXBuildFile; fileRef = B0000000000000000000000F; };
+ B00000000000000000000014 = {isa = PBXBuildFile; fileRef = B00000000000000000000010; };
+ B00000000000000000000015 = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = DiscordIPC.xcconfig; sourceTree = "<group>"; };
+ };
+ rootObject = A00000000000000000000001;
+}
